@@ -1,0 +1,11 @@
+trigger: none
+
+pool:
+  name: Azure-Linux
+
+stages:
+- stage: Ansible
+  jobs:
+  - job: RunAnsible
+    steps:
+    - script: ansible-playbook -i inventory.ini playbook.yml
