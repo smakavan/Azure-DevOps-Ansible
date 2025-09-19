@@ -1,1 +1,10 @@
-ffff
+---
+- name: Create a file on remote host
+  hosts: all
+  become: true
+  tasks:
+    - name: Ensure file exists
+      ansible.builtin.file:
+        path: /home/azureuser/sample.txt
+        state: touch
+        mode: '0644'
