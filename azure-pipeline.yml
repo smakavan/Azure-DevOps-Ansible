@@ -1,7 +1,7 @@
 trigger: none
 
 pool:
-  name: Azure-Linux
+  name: Local-Linux
 
 stages:
 - stage: Ansible
